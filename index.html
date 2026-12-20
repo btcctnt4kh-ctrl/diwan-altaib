@@ -1,1 +1,1211 @@
 
+
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#211810">
+
+    <meta name="description" content="ديوان الطيّب - صدى الصمت. مساحة شعرية تجمع قصائد الطيّب وأعماله الأدبية.">
+
+    <title>ديوان الطيّب | صدى الصمت</title>
+
+    <!-- Arabic Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+
+            --dark: #211810;
+
+            --dark-light: #302318;
+
+            --brown: #60432d;
+
+            --gold: #c5a46a;
+
+            --gold-light: #e0c99b;
+
+            --cream: #f5efe3;
+
+            --paper: #ebe0ce;
+
+            --text: #33271c;
+
+            --muted: #9c8b75;
+
+        }
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+        }
+
+        html {
+
+            scroll-behavior: smooth;
+
+        }
+
+        body {
+
+            font-family: 'Cairo', sans-serif;
+
+            background: var(--cream);
+
+            color: var(--text);
+
+            overflow-x: hidden;
+
+        }
+
+        a {
+
+            color: inherit;
+
+            text-decoration: none;
+
+        }
+
+        button {
+
+            font-family: inherit;
+
+            cursor: pointer;
+
+        }
+
+        /* NAVIGATION */
+
+        header {
+
+            background: var(--dark);
+
+            color: var(--cream);
+
+            border-bottom: 1px solid rgba(197,164,106,.25);
+
+        }
+
+        .navbar {
+
+            max-width: 1200px;
+
+            margin: auto;
+
+            padding: 20px 30px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            gap: 20px;
+
+        }
+
+        .brand {
+
+            display: flex;
+
+            flex-direction: column;
+
+        }
+
+        .brand-name {
+
+            font-family: 'Amiri', serif;
+
+            font-size: 30px;
+
+            color: var(--gold-light);
+
+            line-height: 1.2;
+
+        }
+
+        .brand-subtitle {
+
+            font-size: 10px;
+
+            letter-spacing: 3px;
+
+            color: #b6a48b;
+
+        }
+
+        .nav-links {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 27px;
+
+            font-size: 13px;
+
+            color: #e5d9c7;
+
+        }
+
+        .nav-links a {
+
+            transition: .3s;
+
+        }
+
+        .nav-links a:hover {
+
+            color: var(--gold);
+
+        }
+
+        .nav-button {
+
+            border: 1px solid var(--gold);
+
+            padding: 9px 19px;
+
+            color: var(--gold-light);
+
+            border-radius: 3px;
+
+        }
+
+        /* HERO */
+
+        .hero {
+
+            min-height: 590px;
+
+            background:
+
+                radial-gradient(ellipse at center, rgba(111,77,44,.35), transparent 65%),
+
+                linear-gradient(135deg, #211810, #302117 55%, #211810);
+
+            color: var(--cream);
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+
+            padding: 75px 20px;
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+
+        .hero::before,
+
+        .hero::after {
+
+            content: "✦";
+
+            position: absolute;
+
+            color: rgba(197,164,106,.15);
+
+            font-size: 150px;
+
+        }
+
+        .hero::before {
+
+            top: 30px;
+
+            right: 6%;
+
+        }
+
+        .hero::after {
+
+            bottom: 20px;
+
+            left: 6%;
+
+        }
+
+        .hero-content {
+
+            max-width: 760px;
+
+            position: relative;
+
+            z-index: 1;
+
+        }
+
+        .hero-label {
+
+            color: var(--gold);
+
+            font-size: 13px;
+
+            letter-spacing: 4px;
+
+            margin-bottom: 25px;
+
+        }
+
+        .hero h1 {
+
+            font-family: 'Amiri', serif;
+
+            font-size: clamp(55px, 10vw, 100px);
+
+            font-weight: 700;
+
+            color: var(--gold-light);
+
+            line-height: 1.4;
+
+        }
+
+        .hero h2 {
+
+            font-family: 'Amiri', serif;
+
+            font-size: clamp(25px, 5vw, 42px);
+
+            font-weight: 400;
+
+            margin-top: 0;
+
+            color: #e9dfce;
+
+        }
+
+        .hero-line {
+
+            width: 90px;
+
+            height: 1px;
+
+            background: var(--gold);
+
+            margin: 28px auto;
+
+        }
+
+        .hero-description {
+
+            font-family: 'Amiri', serif;
+
+            font-size: 20px;
+
+            line-height: 2;
+
+            color: #c9bba6;
+
+        }
+
+        .hero-button {
+
+            display: inline-block;
+
+            margin-top: 35px;
+
+            padding: 13px 35px;
+
+            background: var(--gold);
+
+            color: var(--dark);
+
+            font-size: 14px;
+
+            font-weight: 700;
+
+            transition: .3s;
+
+        }
+
+        .hero-button:hover {
+
+            background: var(--gold-light);
+
+            transform: translateY(-3px);
+
+        }
+
+        /* GENERAL SECTIONS */
+
+        .section {
+
+            max-width: 1150px;
+
+            margin: auto;
+
+            padding: 85px 25px;
+
+        }
+
+        .section-heading {
+
+            text-align: center;
+
+            margin-bottom: 45px;
+
+        }
+
+        .section-heading span {
+
+            color: #a18456;
+
+            font-size: 12px;
+
+            letter-spacing: 3px;
+
+        }
+
+        .section-heading h2 {
+
+            font-family: 'Amiri', serif;
+
+            font-size: 39px;
+
+            margin-top: 8px;
+
+            color: var(--dark);
+
+        }
+
+        .section-heading p {
+
+            color: var(--muted);
+
+            font-size: 13px;
+
+            margin-top: 8px;
+
+        }
+
+        /* ABOUT */
+
+        .about {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            align-items: center;
+
+            gap: 60px;
+
+        }
+
+        .about-decoration {
+
+            background: var(--dark);
+
+            color: var(--gold-light);
+
+            min-height: 310px;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            text-align: center;
+
+            border: 8px double rgba(197,164,106,.35);
+
+            outline: 1px solid var(--gold);
+
+            outline-offset: -18px;
+
+            padding: 30px;
+
+        }
+
+        .about-decoration h3 {
+
+            font-family: 'Amiri', serif;
+
+            font-size: 48px;
+
+        }
+
+        .about-decoration p {
+
+            font-size: 12px;
+
+            letter-spacing: 4px;
+
+            margin-top: 10px;
+
+        }
+
+        .about-text h2 {
+
+            font-family: 'Amiri', serif;
+
+            font-size: 39px;
+
+            color: var(--dark);
+
+            margin-bottom: 18px;
+
+        }
+
+        .about-text p {
+
+            color: #746553;
+
+            line-height: 2.3;
+
+            font-size: 14px;
+
+        }
+
+        .more-link {
+
+            display: inline-block;
+
+            margin-top: 25px;
+
+            color: #94713e;
+
+            border-bottom: 1px solid var(--gold);
+
+            padding-bottom: 5px;
+
+            font-size: 13px;
+
+        }
+
+        /* CATEGORIES */
+
+        .categories-section {
+
+            background: var(--paper);
+
+        }
+
+        .categories {
+
+            max-width: 1150px;
+
+            margin: auto;
+
+            padding: 75px 25px;
+
+        }
+
+        .category-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 17px;
+
+        }
+
+        .category-card {
+
+            background: #f7f1e6;
+
+            padding: 30px 15px;
+
+            text-align: center;
+
+            border: 1px solid #dfcfb6;
+
+            transition: .3s;
+
+        }
+
+        .category-card:hover {
+
+            background: var(--dark);
+
+            color: var(--gold-light);
+
+            transform: translateY(-5px);
+
+        }
+
+        .category-icon {
+
+            font-size: 27px;
+
+            color: #a3834e;
+
+            margin-bottom: 12px;
+
+        }
+
+        .category-card h3 {
+
+            font-family: 'Amiri', serif;
+
+            font-size: 24px;
+
+        }
+
+        .category-card p {
+
+            font-size: 11px;
+
+            color: var(--muted);
+
+            margin-top: 5px;
+
+        }
+
+        /* POEMS */
+
+        .poems-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 20px;
+
+        }
+
+        .poem-card {
+
+            background: #fffaf1;
+
+            padding: 28px;
+
+            border: 1px solid #e6dac8;
+
+            transition: .3s;
+
+        }
+
+        .poem-card:hover {
+
+            border-color: var(--gold);
+
+            transform: translateY(-4px);
+
+        }
+
+        .poem-tag {
+
+            color: #a18456;
+
+            font-size: 11px;
+
+        }
+
+        .poem-card h3 {
+
+            font-family: 'Amiri', serif;
+
+            font-size: 26px;
+
+            margin: 13px 0;
+
+        }
+
+        .poem-card p {
+
+            color: #877965;
+
+            font-family: 'Amiri', serif;
+
+            font-size: 17px;
+
+            line-height: 2;
+
+        }
+
+        .poem-card .more-link {
+
+            font-size: 12px;
+
+        }
+
+        /* QUOTE */
+
+        .quote-section {
+
+            background: var(--dark);
+
+            color: var(--cream);
+
+            padding: 90px 25px;
+
+            text-align: center;
+
+        }
+
+        .quote-section .quote-mark {
+
+            font-family: 'Amiri', serif;
+
+            font-size: 70px;
+
+            color: var(--gold);
+
+            line-height: 1;
+
+        }
+
+        .quote-section h2 {
+
+            font-family: 'Amiri', serif;
+
+            font-size: clamp(25px, 5vw, 42px);
+
+            color: var(--gold-light);
+
+            margin: 10px auto;
+
+        }
+
+        .quote-section p {
+
+            font-size: 12px;
+
+            color: #a99a85;
+
+            letter-spacing: 2px;
+
+        }
+
+        /* FOOTER */
+
+        footer {
+
+            background: #17110c;
+
+            color: #b9a990;
+
+            padding: 35px 20px;
+
+            text-align: center;
+
+        }
+
+        footer h3 {
+
+            font-family: 'Amiri', serif;
+
+            font-size: 30px;
+
+            color: var(--gold-light);
+
+        }
+
+        footer p {
+
+            font-size: 12px;
+
+            margin-top: 9px;
+
+            line-height: 2;
+
+        }
+
+        .footer-copy {
+
+            margin-top: 25px;
+
+            padding-top: 20px;
+
+            border-top: 1px solid rgba(197,164,106,.15);
+
+            font-size: 11px;
+
+            color: #81715c;
+
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 800px) {
+
+            .navbar {
+
+                padding: 16px 18px;
+
+            }
+
+            .nav-links {
+
+                gap: 13px;
+
+                font-size: 11px;
+
+            }
+
+            .nav-button {
+
+                padding: 7px 10px;
+
+            }
+
+            .about {
+
+                grid-template-columns: 1fr;
+
+                gap: 35px;
+
+            }
+
+            .category-grid {
+
+                grid-template-columns: repeat(2, 1fr);
+
+            }
+
+            .poems-grid {
+
+                grid-template-columns: repeat(2, 1fr);
+
+            }
+
+        }
+
+        @media (max-width: 480px) {
+
+            .navbar {
+
+                flex-direction: column;
+
+                gap: 15px;
+
+            }
+
+            .nav-links {
+
+                width: 100%;
+
+                justify-content: center;
+
+                flex-wrap: wrap;
+
+            }
+
+            .hero {
+
+                min-height: 520px;
+
+            }
+
+            .hero-description {
+
+                font-size: 17px;
+
+            }
+
+            .section {
+
+                padding: 60px 20px;
+
+            }
+
+            .category-grid {
+
+                gap: 10px;
+
+            }
+
+            .category-card {
+
+                padding: 22px 10px;
+
+            }
+
+            .poems-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .about-decoration {
+
+                min-height: 250px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="index.html" class="brand">
+
+                <span class="brand-name">الطـيّب</span>
+
+                <span class="brand-subtitle">صدى الصمت</span>
+
+            </a>
+
+            <div class="nav-links">
+
+                <a href="index.html">الرئيسية</a>
+
+                <a href="pages/about.html">عن الشاعر</a>
+
+                <a href="#categories">الأقسام</a>
+
+                <a href="#poems">القصائد</a>
+
+                <a href="pages/search.html">البحث</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="hero-label">ديوان شعري شخصي</div>
+
+                <h1>ديوان الطيّب</h1>
+
+                <h2>صدى الصمت</h2>
+
+                <div class="hero-line"></div>
+
+                <p class="hero-description">
+
+                    هنا تسكن الحروف، وتُروى الحكايات،
+
+                    وتجد المشاعر طريقها إلى الكلمات.
+
+                </p>
+
+                <a href="#poems" class="hero-button">
+
+                    تصفّح القصائد
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+
+        <section class="section">
+
+            <div class="about">
+
+                <div class="about-decoration">
+
+                    <div>
+
+                        <h3>الطـيّب</h3>
+
+                        <p>حيث تنطق الحروف بما صمتت عنه القلوب</p>
+
+                    </div>
+
+                </div>
+
+                <div class="about-text">
+
+                    <span style="color:#a18456;font-size:12px;">
+
+                        حكاية شاعر وقلم
+
+                    </span>
+
+                    <h2>من هو الطيّب؟</h2>
+
+                    <p>
+
+                        لكل شاعر حكاية، ولكل قلم بداية،
+
+                        وفي هذا الديوان مساحة تجمع ما خطّه
+
+                        القلم من قصائد وتجارب ومشاعر.
+
+                        هنا تبدأ حكاية الطيّب مع الشعر،
+
+                        وتُحفظ الكلمات لتبقى شاهدة على لحظاتها.
+
+                    </p>
+
+                    <a href="pages/about.html" class="more-link">
+
+                        اكتشف حكاية الشاعر ←
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CATEGORIES -->
+
+        <section class="categories-section" id="categories">
+
+            <div class="categories">
+
+                <div class="section-heading">
+
+                    <span>أبواب الديوان</span>
+
+                    <h2>أقسام الشعر</h2>
+
+                    <p>تنوّعت الأغراض، وبقي الحرف واحداً.</p>
+
+                </div>
+
+                <div class="category-grid">
+
+                    <a href="pages/category.html?type=ghazal" class="category-card">
+
+                        <div class="category-icon">❧</div>
+
+                        <h3>الغزل</h3>
+
+                        <p>قصائد الحب والهوى</p>
+
+                    </a>
+
+                    <a href="pages/category.html?type=fakhr" class="category-card">
+
+                        <div class="category-icon">✧</div>
+
+                        <h3>الفخر</h3>
+
+                        <p>العزّة والاعتزاز</p>
+
+                    </a>
+
+                    <a href="pages/category.html?type=emotions" class="category-card">
+
+                        <div class="category-icon">❀</div>
+
+                        <h3>الوجدانيات</h3>
+
+                        <p>تأملات ومشاعر</p>
+
+                    </a>
+
+                    <a href="pages/category.html?type=popular" class="category-card">
+
+                        <div class="category-icon">⌘</div>
+
+                        <h3>الشعبي</h3>
+
+                        <p>الشعر الشعبي</p>
+
+                    </a>
+
+                    <a href="pages/category.html?type=nabati" class="category-card">
+
+                        <div class="category-icon">۞</div>
+
+                        <h3>النبطي</h3>
+
+                        <p>الشعر النبطي</p>
+
+                    </a>
+
+                    <a href="pages/category.html?type=classical" class="category-card">
+
+                        <div class="category-icon">✒</div>
+
+                        <h3>الفصيح</h3>
+
+                        <p>الشعر العربي الفصيح</p>
+
+                    </a>
+
+                    <a href="pages/category.html?type=national" class="category-card">
+
+                        <div class="category-icon">♜</div>
+
+                        <h3>الوطني</h3>
+
+                        <p>قصائد الوطن</p>
+
+                    </a>
+
+                    <a href="pages/search.html" class="category-card">
+
+                        <div class="category-icon">⌕</div>
+
+                        <h3>جميع القصائد</h3>
+
+                        <p>اكتشف كامل الديوان</p>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURED POEMS -->
+
+        <section class="section" id="poems">
+
+            <div class="section-heading">
+
+                <span>من بين السطور</span>
+
+                <h2>من قصائد الديوان</h2>
+
+                <p>مختارات من حروف الطيّب.</p>
+
+            </div>
+
+            <div class="poems-grid">
+
+                <article class="poem-card">
+
+                    <span class="poem-tag">قصيدة مميزة</span>
+
+                    <h3>هدايا لا تُشترى</h3>
+
+                    <p>
+
+                        بعض الهدايا لا تُشترى،
+
+                        وبعض الحروف تبقى في الذاكرة.
+
+                    </p>
+
+                    <a href="pages/poem.html?id=1" class="more-link">
+
+                        قراءة القصيدة ←
+
+                    </a>
+
+                </article>
+
+                <article class="poem-card">
+
+                    <span class="poem-tag">من الوجدانيات</span>
+
+                    <h3>صدى الصمت</h3>
+
+                    <p>
+
+                        حين تضيق الكلمات،
+
+                        يصبح للصمت صوت آخر.
+
+                    </p>
+
+                    <a href="pages/poem.html?id=2" class="more-link">
+
+                        قراءة القصيدة ←
+
+                    </a>
+
+                </article>
+
+                <article class="poem-card">
+
+                    <span class="poem-tag">من الغزل</span>
+
+                    <h3>بِعَيْنَيَّ أَرَاكِ</h3>
+
+                    <p>
+
+                        للحروف حكايات،
+
+                        وللعيون لغة لا تشبه الكلام.
+
+                    </p>
+
+                    <a href="pages/poem.html?id=3" class="more-link">
+
+                        قراءة القصيدة ←
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- QUOTE -->
+
+        <section class="quote-section">
+
+            <div class="quote-mark">❝</div>
+
+            <h2>بعض الصمت قصيدة، وبعض الحروف حياة.</h2>
+
+            <p>الطـيّب — صدى الصمت</p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>ديوان الطيّب</h3>
+
+        <p>
+
+            صدى الصمت<br>
+
+            مساحة للحرف، وذاكرة للقصيدة.
+
+        </p>
+
+        <div class="footer-copy">
+
+            جميع الحقوق محفوظة © 2026 — الطيّب
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
