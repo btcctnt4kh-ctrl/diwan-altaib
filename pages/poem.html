@@ -1,1 +1,379 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>القصيدة | ديوان الطيّب</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f7f2e9;
+      color: #38271e;
+      font-family: 'Cairo', sans-serif;
+      line-height: 2;
+    }
+
+    header {
+      background: #38271e;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      color: #d9b779;
+      font-family: 'Amiri', serif;
+      font-size: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #f4ead9;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #d9b779;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #4a3326, #241a15);
+      text-align: center;
+      padding: 65px 20px;
+      color: white;
+    }
+
+    .hero h1 {
+      color: #e3c58e;
+      font-family: 'Amiri', serif;
+      font-size: 43px;
+    }
+
+    .hero p {
+      color: #e5d8c5;
+      margin-top: 8px;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: auto;
+      padding: 45px 20px 70px;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: #86633d;
+      text-decoration: none;
+      margin-bottom: 25px;
+      font-size: 14px;
+    }
+
+    .poem-card {
+      background: #fffdf9;
+      border: 1px solid #e5d8c5;
+      border-radius: 16px;
+      padding: 40px 25px;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(70, 45, 25, 0.05);
+    }
+
+    .poem-category {
+      display: inline-block;
+      background: #eee2ce;
+      color: #795833;
+      border-radius: 30px;
+      padding: 5px 18px;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
+    .poem-title {
+      font-family: 'Amiri', serif;
+      color: #543b29;
+      font-size: 38px;
+      margin-bottom: 8px;
+    }
+
+    .poem-author {
+      color: #927c65;
+      font-size: 14px;
+      margin-bottom: 30px;
+    }
+
+    .poem-content {
+      font-family: 'Amiri', serif;
+      font-size: 25px;
+      line-height: 2.3;
+      color: #493225;
+      white-space: pre-line;
+      margin: 25px auto;
+      max-width: 650px;
+    }
+
+    .poem-divider {
+      width: 70px;
+      height: 2px;
+      background: #c3a16a;
+      margin: 25px auto;
+    }
+
+    .poem-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    button {
+      border: none;
+      background: #765333;
+      color: white;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-family: 'Cairo', sans-serif;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 14px;
+    }
+
+    button:hover {
+      background: #4a3326;
+    }
+
+    .copyright {
+      color: #927c65;
+      font-size: 13px;
+      margin-top: 30px;
+    }
+
+    .not-found {
+      text-align: center;
+      padding: 50px 20px;
+      color: #795833;
+    }
+
+    footer {
+      background: #38271e;
+      color: #d9cbb8;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 13px;
+    }
+
+    footer span {
+      color: #d9b779;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .poem-title {
+        font-size: 32px;
+      }
+
+      .poem-content {
+        font-size: 22px;
+      }
+
+      .poem-card {
+        padding: 30px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a href="../index.html" class="logo">الطَّيّب</a>
+
+    <nav>
+      <a href="../index.html">الرئيسية</a>
+      <a href="about.html">من هو الطيّب؟</a>
+      <a href="category.html">أقسام الشعر</a>
+      <a href="search.html">البحث</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>ديوان الطيّب</h1>
+    <p>صدى الصمت.. حين تتحدث الأبيات</p>
+  </section>
+
+  <main class="container">
+
+    <a href="category.html" class="back-link">
+      ← العودة إلى أقسام الشعر
+    </a>
+
+    <div id="poemArea">
+
+      <article class="poem-card">
+
+        <span class="poem-category" id="poemCategory">
+          قصيدة
+        </span>
+
+        <h2 class="poem-title" id="poemTitle">
+          عنوان القصيدة
+        </h2>
+
+        <p class="poem-author">
+          بقلم الطيّب | محمد حكمي
+        </p>
+
+        <div class="poem-divider"></div>
+
+        <div class="poem-content" id="poemContent">
+          لم تُضف أبيات القصيدة بعد.
+        </div>
+
+        <div class="poem-divider"></div>
+
+        <div class="poem-actions">
+          <button onclick="copyPoem()">نسخ القصيدة</button>
+          <button onclick="sharePoem()">مشاركة القصيدة</button>
+        </div>
+
+        <p class="copyright">
+          © جميع الحقوق محفوظة للشاعر الطيّب
+        </p>
+
+      </article>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <p>جميع الحقوق محفوظة © 2026 <span>ديوان الطيّب</span></p>
+    <p>محمد حكمي | الطَّيّب</p>
+  </footer>
+
+  <script>
+
+    /*
+      بيانات تجريبية للعرض فقط.
+      ستُربط القصائد الحقيقية بقاعدة البيانات لاحقاً.
+    */
+
+    const poems = {
+      "1": {
+        title: "هدايا لا تُشترى",
+        category: "وجدانيات",
+        content: "ستُضاف أبيات القصيدة هنا لاحقاً."
+      },
+
+      "2": {
+        title: "بِعَيْنَيَّ أَرَاكِ",
+        category: "غزل",
+        content: "ستُضاف أبيات القصيدة هنا لاحقاً."
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const poemId = params.get("id");
+
+    const poem = poems[poemId];
+
+    if (poem) {
+
+      document.getElementById("poemTitle").textContent = poem.title;
+
+      document.getElementById("poemCategory").textContent = poem.category;
+
+      document.getElementById("poemContent").textContent = poem.content;
+
+      document.title = poem.title + " | ديوان الطيّب";
+
+    } else {
+
+      document.getElementById("poemArea").innerHTML = `
+        <div class="not-found">
+          <h2>لم يتم العثور على القصيدة</h2>
+          <p>قد تكون القصيدة غير موجودة أو أن الرابط غير صحيح.</p>
+          <br>
+          <a href="category.html">العودة إلى أقسام الشعر</a>
+        </div>
+      `;
+
+    }
+
+    function copyPoem() {
+
+      const title = document.getElementById("poemTitle").textContent;
+      const content = document.getElementById("poemContent").textContent;
+
+      const fullText =
+        title + "\n\n" +
+        content + "\n\n" +
+        "بقلم الطيّب | محمد حكمي";
+
+      navigator.clipboard.writeText(fullText)
+        .then(() => alert("تم نسخ القصيدة"))
+        .catch(() => alert("تعذّر النسخ، حاول مرة أخرى"));
+
+    }
+
+    async function sharePoem() {
+
+      const title = document.getElementById("poemTitle").textContent;
+      const content = document.getElementById("poemContent").textContent;
+
+      const shareData = {
+        title: title,
+        text: content + "\n\nبقلم الطيّب | محمد حكمي",
+        url: window.location.href
+      };
+
+      if (navigator.share) {
+
+        try {
+          await navigator.share(shareData);
+        } catch (error) {
+          // أُلغيت المشاركة أو لم تكتمل.
+        }
+
+      } else {
+
+        copyPoem();
+
+      }
+
+    }
+
+  </script>
+
+</body>
+</html>
