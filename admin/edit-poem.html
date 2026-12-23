@@ -1,1 +1,77 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>تعديل قصيدة | الطيّب</title>
+  <link rel="stylesheet" href="./admin.css">
+</head>
+<body class="admin-page">
+
+  <header class="admin-header">
+    <a href="./dashboard.html" class="admin-brand">الطَّيّب</a>
+    <a href="./poems.html" class="back-link">العودة للقصائد</a>
+  </header>
+
+  <main class="admin-container">
+    <section class="welcome-section">
+      <p class="eyebrow">إدارة المحتوى</p>
+      <h1>تعديل قصيدة</h1>
+      <p>يمكنك تعديل عنوان القصيدة وتصنيفها ونصها.</p>
+    </section>
+
+    <section class="admin-section form-card">
+      <form id="editPoemForm">
+
+        <input type="hidden" id="editPoemId">
+
+        <label for="editPoemTitle">عنوان القصيدة</label>
+        <input
+          type="text"
+          id="editPoemTitle"
+          placeholder="عنوان القصيدة"
+          required
+        >
+
+        <label for="editPoemCategory">تصنيف القصيدة</label>
+        <select id="editPoemCategory" required>
+          <option value="">اختر التصنيف</option>
+          <option value="غزل">غزل</option>
+          <option value="فخر">فخر</option>
+          <option value="وجدانيات">وجدانيات</option>
+          <option value="شعبي">شعبي</option>
+          <option value="نبطي">نبطي</option>
+          <option value="فصيح">فصيح</option>
+          <option value="وطني">وطني</option>
+        </select>
+
+        <label for="editPoemText">نص القصيدة</label>
+        <textarea
+          id="editPoemText"
+          rows="12"
+          placeholder="نص القصيدة..."
+          required
+        ></textarea>
+
+        <label for="editPoemDate">تاريخ النشر</label>
+        <input type="date" id="editPoemDate">
+
+        <label class="checkbox-label">
+          <input type="checkbox" id="editPoemFeatured">
+          <span>إبراز القصيدة في الصفحة الرئيسية</span>
+        </label>
+
+        <button type="submit" class="primary-button">
+          حفظ التعديلات
+        </button>
+
+        <p id="editPoemMessage" class="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="./admin.js"></script>
+</body>
+</html>
