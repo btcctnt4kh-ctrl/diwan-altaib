@@ -1,1 +1,73 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>إدارة ديوان الطيّب</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #17120e;
+      color: #f3e8d5;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .container {
+      padding: 35px 25px;
+    }
+
+    h1 {
+      color: #d4ad68;
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: #c5b8a5;
+      font-size: 15px;
+    }
+
+    .loader {
+      width: 32px;
+      height: 32px;
+      margin: 25px auto 0;
+      border: 3px solid #51412d;
+      border-top-color: #d4ad68;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <h1>الطَّيّب</h1>
+    <p>لوحة إدارة ديوان صدى الصمت</p>
+    <p>جاري فتح لوحة الإدارة...</p>
+    <div class="loader"></div>
+  </main>
+
+  <script>
+    // توجيه الزائر إلى صفحة تسجيل الدخول
+    window.location.replace("./login.html");
+  </script>
+</body>
+</html>
+
