@@ -1,1 +1,71 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>الإعدادات | الطيّب</title>
+  <link rel="stylesheet" href="./admin.css">
+</head>
+<body class="admin-page">
+
+  <header class="admin-header">
+    <a href="./dashboard.html" class="admin-brand">الطَّيّب</a>
+    <a href="./dashboard.html" class="back-link">لوحة التحكم</a>
+  </header>
+
+  <main class="admin-container">
+    <section class="welcome-section">
+      <p class="eyebrow">إعدادات الموقع</p>
+      <h1>الإعدادات</h1>
+      <p>إدارة المعلومات العامة لديوان صدى الصمت.</p>
+    </section>
+
+    <section class="admin-section form-card">
+      <form id="settingsForm">
+
+        <label for="siteName">اسم الموقع</label>
+        <input
+          type="text"
+          id="siteName"
+          value="ديوان الطيّب"
+          required
+        >
+
+        <label for="poetName">اسم الشاعر</label>
+        <input
+          type="text"
+          id="poetName"
+          value="الطَّيّب"
+          required
+        >
+
+        <label for="siteDescription">وصف الموقع</label>
+        <textarea
+          id="siteDescription"
+          rows="5"
+          placeholder="اكتب وصف الديوان..."
+        >ديوان صدى الصمت، مساحة شعرية تجمع قصائد الطيّب.</textarea>
+
+        <label for="siteEmail">البريد الإلكتروني للتواصل</label>
+        <input
+          type="email"
+          id="siteEmail"
+          placeholder="example@email.com"
+        >
+
+        <button type="submit" class="primary-button">
+          حفظ الإعدادات
+        </button>
+
+        <p id="settingsMessage" class="message" role="status"></p>
+      </form>
+    </section>
+
+    <a href="../index.html" class="back-link">العودة إلى الديوان</a>
+  </main>
+
+  <script src="./admin.js"></script>
+</body>
+</html>
