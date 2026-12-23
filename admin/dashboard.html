@@ -1,1 +1,78 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>لوحة التحكم | الطيّب</title>
+  <link rel="stylesheet" href="./admin.css">
+</head>
+<body class="admin-page">
+
+  <header class="admin-header">
+    <a href="./dashboard.html" class="admin-brand">الطَّيّب</a>
+    <button class="logout-button" id="logoutButton">تسجيل الخروج</button>
+  </header>
+
+  <main class="admin-container">
+    <section class="welcome-section">
+      <p class="eyebrow">لوحة الإدارة</p>
+      <h1>مرحباً بك في لوحة التحكم</h1>
+      <p>من هنا تستطيع إدارة محتويات ديوان صدى الصمت.</p>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat-card">
+        <span>إجمالي القصائد</span>
+        <strong id="poemsCount">—</strong>
+      </article>
+
+      <article class="stat-card">
+        <span>الرسائل</span>
+        <strong id="messagesCount">—</strong>
+      </article>
+
+      <article class="stat-card">
+        <span>المستخدمون</span>
+        <strong id="usersCount">—</strong>
+      </article>
+    </section>
+
+    <section class="admin-section">
+      <h2>إدارة الديوان</h2>
+
+      <div class="admin-links">
+        <a href="./poems.html" class="admin-link">
+          <span>إدارة القصائد</span>
+          <span>←</span>
+        </a>
+
+        <a href="./add-poem.html" class="admin-link">
+          <span>إضافة قصيدة جديدة</span>
+          <span>←</span>
+        </a>
+
+        <a href="./messages.html" class="admin-link">
+          <span>إدارة الرسائل</span>
+          <span>←</span>
+        </a>
+
+        <a href="./users.html" class="admin-link">
+          <span>إدارة المستخدمين</span>
+          <span>←</span>
+        </a>
+
+        <a href="./settings.html" class="admin-link">
+          <span>الإعدادات</span>
+          <span>←</span>
+        </a>
+      </div>
+    </section>
+
+    <a href="../index.html" class="back-link">زيارة الديوان</a>
+  </main>
+
+  <script src="./admin.js"></script>
+</body>
+</html>
