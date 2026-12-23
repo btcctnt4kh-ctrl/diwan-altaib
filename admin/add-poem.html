@@ -1,1 +1,75 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>إضافة قصيدة | الطيّب</title>
+  <link rel="stylesheet" href="./admin.css">
+</head>
+<body class="admin-page">
+
+  <header class="admin-header">
+    <a href="./dashboard.html" class="admin-brand">الطَّيّب</a>
+    <a href="./poems.html" class="back-link">العودة للقصائد</a>
+  </header>
+
+  <main class="admin-container">
+    <section class="welcome-section">
+      <p class="eyebrow">إدارة المحتوى</p>
+      <h1>إضافة قصيدة جديدة</h1>
+      <p>أضف قصيدة إلى ديوان صدى الصمت.</p>
+    </section>
+
+    <section class="admin-section form-card">
+      <form id="addPoemForm">
+
+        <label for="poemTitle">عنوان القصيدة</label>
+        <input
+          type="text"
+          id="poemTitle"
+          placeholder="اكتب عنوان القصيدة"
+          required
+        >
+
+        <label for="poemCategory">تصنيف القصيدة</label>
+        <select id="poemCategory" required>
+          <option value="">اختر التصنيف</option>
+          <option value="غزل">غزل</option>
+          <option value="فخر">فخر</option>
+          <option value="وجدانيات">وجدانيات</option>
+          <option value="شعبي">شعبي</option>
+          <option value="نبطي">نبطي</option>
+          <option value="فصيح">فصيح</option>
+          <option value="وطني">وطني</option>
+        </select>
+
+        <label for="poemText">نص القصيدة</label>
+        <textarea
+          id="poemText"
+          rows="12"
+          placeholder="اكتب أبيات القصيدة هنا..."
+          required
+        ></textarea>
+
+        <label for="poemDate">تاريخ النشر</label>
+        <input type="date" id="poemDate">
+
+        <label class="checkbox-label">
+          <input type="checkbox" id="poemFeatured">
+          <span>إبراز القصيدة في الصفحة الرئيسية</span>
+        </label>
+
+        <button type="submit" class="primary-button">
+          حفظ القصيدة
+        </button>
+
+        <p id="addPoemMessage" class="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="./admin.js"></script>
+</body>
+</html>
