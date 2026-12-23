@@ -1,1 +1,52 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>الرسائل | الطيّب</title>
+  <link rel="stylesheet" href="./admin.css">
+</head>
+<body class="admin-page">
+
+  <header class="admin-header">
+    <a href="./dashboard.html" class="admin-brand">الطَّيّب</a>
+    <a href="./dashboard.html" class="back-link">لوحة التحكم</a>
+  </header>
+
+  <main class="admin-container">
+    <section class="welcome-section">
+      <p class="eyebrow">إدارة التواصل</p>
+      <h1>الرسائل</h1>
+      <p>إدارة الرسائل الواردة إلى ديوان الطيّب.</p>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat-card">
+        <span>إجمالي الرسائل</span>
+        <strong id="totalMessages">—</strong>
+      </article>
+
+      <article class="stat-card">
+        <span>رسائل جديدة</span>
+        <strong id="newMessages">—</strong>
+      </article>
+    </section>
+
+    <section class="admin-section">
+      <div class="section-heading">
+        <h2>صندوق الرسائل</h2>
+      </div>
+
+      <div id="messagesList" class="messages-list">
+        <p class="empty-state">
+          ستظهر الرسائل هنا بعد ربط قاعدة البيانات.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./admin.js"></script>
+</body>
+</html>
