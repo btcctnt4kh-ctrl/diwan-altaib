@@ -1,1 +1,47 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>المستخدمون | الطيّب</title>
+  <link rel="stylesheet" href="./admin.css">
+</head>
+<body class="admin-page">
+
+  <header class="admin-header">
+    <a href="./dashboard.html" class="admin-brand">الطَّيّب</a>
+    <a href="./dashboard.html" class="back-link">لوحة التحكم</a>
+  </header>
+
+  <main class="admin-container">
+    <section class="welcome-section">
+      <p class="eyebrow">إدارة الحسابات</p>
+      <h1>المستخدمون</h1>
+      <p>عرض حسابات المستخدمين المسجلين في الديوان.</p>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat-card">
+        <span>إجمالي المستخدمين</span>
+        <strong id="totalUsers">—</strong>
+      </article>
+    </section>
+
+    <section class="admin-section">
+      <div class="section-heading">
+        <h2>قائمة المستخدمين</h2>
+      </div>
+
+      <div id="usersList" class="users-list">
+        <p class="empty-state">
+          ستظهر حسابات المستخدمين هنا بعد ربط قاعدة البيانات.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./admin.js"></script>
+</body>
+</html>
